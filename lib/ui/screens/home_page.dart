@@ -7,14 +7,14 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SafeArea(
-        child: Ink(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: <Color>[Color(0xFF000000), Color(0xFF1D0E44)],
-              begin: Alignment.topCenter,
-            ),
+      body: Ink(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            colors: <Color>[Color(0xFF000000), Color(0xFF1D0E44)],
+            begin: Alignment.topCenter,
           ),
+        ),
+        child: SafeArea(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 26),
             child: Center(
